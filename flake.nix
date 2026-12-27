@@ -60,6 +60,7 @@
             go-task
             golangci-lint
             goreleaser
+            govulncheck
             yamllint
           ];
           env.GOTOOLCHAIN = "local";

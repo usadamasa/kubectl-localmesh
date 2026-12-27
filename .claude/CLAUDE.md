@@ -141,7 +141,8 @@ Taskfileを使った標準開発ワークフローを提供します。
 **主な機能**:
 - `task build`: プロジェクトビルド
 - `task test`: テスト実行
-- `task lint`: 静的解析（yamllint + golangci-lint）
+- `task lint`: 静的解析（yamllint + golangci-lint + govulncheck）
+- `task vulncheck`: 到達する既知の脆弱性の検査（CIと週次の`vulncheck` workflowも同じtaskで合否を決める）
 - `task format`: コードフォーマット
 - `direnv allow`: 開発ツールの読み込み（`flake.nix`のdevShell）
 
@@ -354,6 +355,7 @@ TCPService (GCP SSH tunnel)
   - `task`: タスクランナー（Taskfile.yaml実行）
   - `golangci-lint`: Go静的解析ツール
   - `goreleaser`: リリース自動化ツール
+  - `govulncheck`: 依存と標準ライブラリの脆弱性検査（`task vulncheck`で使用）
   - `yamllint`: YAML静的解析ツール（`task lint`で使用）
   - 版は`flake.lock`が固定するnixpkgsで決まる。CIも同じflakeを`nicknovitski/nix-develop`で読み込む
 

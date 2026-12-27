@@ -54,6 +54,10 @@ jobs:
       - name: Build
         run: task build
 
+      # 脆弱性の指摘で lint・test・build の結果が隠れないよう、最後に回す
+      - name: govulncheck
+        run: task vulncheck
+
   yamllint:
     runs-on: ubuntu-latest
     steps:
