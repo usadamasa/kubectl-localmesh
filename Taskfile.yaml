@@ -26,6 +26,18 @@ tasks:
     cmds:
       - yamllint -c .yamllint.yaml .
       - golangci-lint run
+      - task: vulncheck
+
+  vulncheck:
+    desc: Run govulncheck in symbol mode (called by lint, CI and the weekly vulncheck workflow)
+    cmds:
+      - govulncheck ./...
+
+  vulncheck:module:
+    desc: Run govulncheck in module mode (shown by the weekly vulncheck workflow, not a gate)
+    # 到達しない修正版無しの脆弱性でも落ちるため、合否には入れない
+    cmds:
+      - govulncheck -scan module
 
   install:
     desc: Install the binary to $GOBIN

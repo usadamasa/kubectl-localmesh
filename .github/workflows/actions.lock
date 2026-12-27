@@ -13,6 +13,9 @@ workflows:
         - 'actions/create-github-app-token@v3.5.0'
         - 'songmu/tagpr@v1.22.1'
         - 'usadamasa/gh-manage@main'
+    '.github/workflows/vulncheck.yaml':
+        - 'actions/checkout@v7.0.1'
+        - 'usadamasa/gh-manage@main'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'

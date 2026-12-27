@@ -54,6 +54,10 @@ task lint
 通常、以下のツールを実行:
 - yamllint: YAML設定ファイル検証
 - golangci-lint: Go静的解析
+- govulncheck: 到達する既知の脆弱性の検査（`task vulncheck`、symbolモード）
+
+CIと週次の`vulncheck` workflowも`task vulncheck`で合否を決めます。
+`task vulncheck:module`は到達しない脆弱性も含めて調べるもので、週次のworkflowが結果を表示するだけで合否には入れません。
 
 **Format（コードフォーマット）**:
 ```bash
