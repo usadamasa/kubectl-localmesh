@@ -131,6 +131,15 @@ DB (Cloud SQL等、Private IP)
 このプロジェクトでは、開発タスクの実行に[Task](https://taskfile.dev)を使用します。
 詳細な開発ワークフローについては、以下のskillsを参照してください。
 
+### PRのラベル
+
+PRのラベルで、次のバージョン（`.tagpr`の`minorLabels`）とリリースノートの分類（`.github/release.yml`）が決まります。
+
+- 本文に、閉じるissueを`Closes #N`で1行ずつ書く。pr-labels workflowがissueの種類のラベルをPRへ写す
+- issueを閉じないPRは、`gh pr create --label`で種類のラベルを付けて作る。選び方は`github-ops:labeling-github-issues` skill
+- `enhancement`のPRがあるリリースはminorが上がる。互換を壊すPRには種類に加えて`breaking-change`を付ける（1.0より前はこれもminor）
+- CIや開発環境だけを変え、使う人から見た動作が変わらないPRには`enhancement`ではなく`refactor`を付ける（`enhancement`だとminorが上がる）
+
 ### 利用可能なSkills
 
 開発作業には、以下のskillsが利用できます：
