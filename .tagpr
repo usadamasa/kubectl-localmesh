@@ -45,8 +45,10 @@
 #   tagpr.commitPrefix (Optional)
 #       Prefix of commit message. Default is "[tagpr]"
 #
+# 1.0 より前は、破壊的変更でも minor を上げる。major は Release PR に tagpr:major を付けて上げる
 [tagpr]
   vPrefix = true
   releaseBranch = main
   versionFile = -
   release = draft
+  minorLabels = minor,enhancement,breaking-change
