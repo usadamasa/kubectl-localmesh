@@ -58,6 +58,7 @@ task lint
 
 CIと週次の`vulncheck` workflowも`task vulncheck`で合否を決めます。
 `task vulncheck:module`は到達しない脆弱性も含めて調べるもので、週次のworkflowが結果を表示するだけで合否には入れません。
+`task vulncheck:binary`はgoreleaserでビルドした配布バイナリをbinaryモードで調べるもので、これも週次のworkflowが結果を表示するだけです。
 
 **Format（コードフォーマット）**:
 ```bash

@@ -39,6 +39,21 @@ tasks:
     cmds:
       - govulncheck -scan module
 
+  vulncheck:binary:
+    desc: Run govulncheck in binary mode on the goreleaser build (shown by the weekly vulncheck workflow, not a gate)
+    # symbol と module のモードは標準ライブラリの版を「検査を動かしている Go」で判定する。
+    # binary モードはバイナリに埋め込まれたビルド情報を読むので、リリースと同じ設定でビルドした
+    # 配布バイナリの Go と module を見られる。到達の判定は粗くなるため、合否には入れない
+    cmds:
+      - goreleaser build --snapshot --clean
+      - |
+        rc=0
+        for bin in dist/*/kubectl-localmesh; do
+          printf '%s\n' "--- ${bin} ---"
+          govulncheck -mode binary "$bin" || rc=1
+        done
+        exit "$rc"
+
   install:
     desc: Install the binary to $GOBIN
     vars:
