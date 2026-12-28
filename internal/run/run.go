@@ -12,7 +12,7 @@ import (
 	"github.com/usadamasa/kubectl-localmesh/internal/hosts"
 	"github.com/usadamasa/kubectl-localmesh/internal/log"
 	"github.com/usadamasa/kubectl-localmesh/internal/loopback"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v4"
 )
 
 func Run(ctx context.Context, cfg *config.Config, logLevel string, updateHosts bool, experimentalSSH bool) error {
