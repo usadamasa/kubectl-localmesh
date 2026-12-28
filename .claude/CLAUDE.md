@@ -352,7 +352,7 @@ TCPService (GCP SSH tunnel)
       - SSH秘密鍵（`~/.ssh/google_compute_engine`、`~/.ssh/id_ed25519`、`~/.ssh/id_rsa`のいずれか）が必要
 
 - **Go modules:**
-  - `gopkg.in/yaml.v3`: 設定ファイルパース
+  - `go.yaml.in/yaml/v4`: 設定ファイルパース
   - `k8s.io/client-go v0.35.0+`: Kubernetes client with WebSocket support
   - `github.com/santhosh-tekuri/jsonschema/v6`: JSON Schema Draft 2020-12検証（validateコマンド用）
   - `golang.org/x/crypto/ssh`: SSH client（GCP SSH Bastion experimental用）
