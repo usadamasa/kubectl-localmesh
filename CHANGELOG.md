@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.4.8](https://github.com/usadamasa/kubectl-localmesh/compare/v0.4.7...v0.4.8) - 2027-01-02
+
+### Dependencies
+- chore(deps): bump patch-go from `6566dbe` to `ecaca13` by @dependabot[bot] in https://github.com/usadamasa/kubectl-localmesh/pull/189
+- chore(deps): bump nixpkgs from `23bf328` to `c4761e9` by @dependabot[bot] in https://github.com/usadamasa/kubectl-localmesh/pull/188
+
 ## [v0.4.7](https://github.com/usadamasa/kubectl-localmesh/compare/v0.4.6...v0.4.7) - 2026-12-28
 
 ### Refactoring
