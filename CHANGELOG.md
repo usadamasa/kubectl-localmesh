@@ -1,5 +1,22 @@
 # Changelog
 
+## [v0.4.7](https://github.com/usadamasa/kubectl-localmesh/compare/v0.4.6...v0.4.7) - 2026-12-28
+
+### Refactoring
+- ci: 低リスクの Dependabot PR に auto-merge を予約する by @usadamasa in https://github.com/usadamasa/kubectl-localmesh/pull/181
+- ci: govulncheck を CI と週次で実行する by @usadamasa in https://github.com/usadamasa/kubectl-localmesh/pull/183
+- build(nix): Go の差し替えを gh-manage の共有の定義に切り替える by @usadamasa in https://github.com/usadamasa/kubectl-localmesh/pull/184
+- ci: enhancement の PR で minor を上げ、リリースノートを種類で分ける by @usadamasa in https://github.com/usadamasa/kubectl-localmesh/pull/185
+### Dependencies
+- chore(deps): bump actions/create-github-app-token from 3.4.0 to 3.5.0 by @dependabot[bot] in https://github.com/usadamasa/kubectl-localmesh/pull/179
+- chore(deps): bump Songmu/tagpr from 1.22.0 to 1.22.1 by @dependabot[bot] in https://github.com/usadamasa/kubectl-localmesh/pull/178
+- chore(deps): bump golang.org/x/crypto from 0.60.0 to 0.62.0 by @dependabot[bot] in https://github.com/usadamasa/kubectl-localmesh/pull/176
+- chore(deps): bump the k8s group across 1 directory with 3 updates by @dependabot[bot] in https://github.com/usadamasa/kubectl-localmesh/pull/173
+- chore(deps): bump nixpkgs from `c555305` to `23bf328` by @dependabot[bot] in https://github.com/usadamasa/kubectl-localmesh/pull/180
+- chore(deps): YAML のライブラリを go.yaml.in/yaml/v4 へ乗り換える by @usadamasa in https://github.com/usadamasa/kubectl-localmesh/pull/186
+### Other
+- ci: 週次の vulncheck で goreleaser の配布バイナリを binary モードでも検査する by @usadamasa in https://github.com/usadamasa/kubectl-localmesh/pull/187
+
 ## [v0.4.6](https://github.com/usadamasa/kubectl-localmesh/compare/v0.4.5...v0.4.6) - 2026-12-12
 
 ### New Features 🎉
